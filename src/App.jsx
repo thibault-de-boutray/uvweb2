@@ -1,8 +1,14 @@
+import HeaderComponants from "./components/header/headerComponants"
+
 
 
 function App() {
   
-  return ;
+  return (
+    <>
+      <HeaderComponants />
+    </>
+  )
 }
 
 export default App
